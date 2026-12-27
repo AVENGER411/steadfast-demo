@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Steadfast Security Vaults — Design Preview</title>
+  <meta name="description" content="Explore a private safe deposit box concept for London and Manchester. Compare three box sizes and plan a sample rental.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/vault.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+  <script defer src="tracker.js"></script>
+<style>:root{--gold:#e1bd80;--hero:url("assets/vault.png")}</style>
+  <script type="application/json" id="site-config">{"Business":{"brandName":"STEADFAST","brandSubtitle":"SECURITY VAULTS","logo":"assets/mark.svg","accent":"#e1bd80","pageTitle":"Steadfast Security Vaults — Design Preview","description":"Explore a private safe deposit box concept for London and Manchester. Compare three box sizes and plan a sample rental."},"Navigation":{"boxes":"Box Sizes","guide":"How It Works","locations":"Locations","faq":"FAQs","tracker":"Vault Demo","reserve":"Plan a Rental"},"Homepage":{"headline":"Private Safe","emphasis":"Deposit Boxes","intro":"Keep your jewellery, documents and family heirlooms in a private vault with automated access.","primaryButton":"Explore Box Sizes","tourButton":"How It Works","image":"assets/vault.png"},"Features":{"features":[{"title":"Biometric Access","subtitle":"Personal verification"},{"title":"Automated Vault","subtitle":"Robotic box retrieval"},{"title":"Private Viewing","subtitle":"A room to yourself"},{"title":"Flexible Rentals","subtitle":"Monthly or annual plans"}]},"Pricing":{"kicker":"Sizes & pricing","title":"Choose your","emphasis":"box","intro":"Compare sample rates by box depth and rental term.","boxes":[{"name":"Standard","depth":70,"rate":49,"fits":"Passports, folded deeds, and a few pieces of jewellery."},{"name":"Medium","depth":120,"rate":75,"fits":"Small jewellery cases, watches, and stacks of documents."},{"name":"Large","depth":170,"rate":99,"fits":"Boxed collections, keepsakes, and larger family heirlooms."}]},"Tour":{"kicker":"Inside Steadfast","title":"How it","emphasis":"works","image":"assets/drawer.png","imageDescription":"Brass-trimmed safe deposit drawer in a wall of vault boxes","steps":[{"title":"Choose a box","description":"Pick the location you’ll visit most often. Compare box depths with your largest item, then choose a monthly or annual plan.","image":"assets/london.png"},{"title":"Enrol in person","description":"At your first visit, a team member would check your ID, explain the rental terms, and set up biometric access.","image":"assets/vault.png"},{"title":"Access your box privately","description":"Once you verify your identity, the automated vault brings your box to a private room. Return the box to the retrieval unit when you finish.","image":"assets/drawer.png"}]},"Locations":{"kicker":"Locations","title":"Find your","emphasis":"vault","intro":"Choose a sample location for your reservation plan.","selectButton":"Select Location","cities":[{"city":"London","region":"England","image":"assets/london.png"},{"city":"Manchester","region":"England","image":"assets/manchester.png"}]},"FAQs":{"kicker":"FAQs","title":"Common","emphasis":"questions","questions":[{"question":"How can I preview a vault status?","answer":"Select Vault Demo, then choose London or Manchester to see a fictional rental. This preview cannot access client accounts or accept private keys."},{"question":"Which box size should I choose?","answer":"Measure your largest item in its case. Allow space for the lid to close without pressure. The three sample depths are 70, 120 and 170 mm. Confirm the usable length and width with the facility before booking."},{"question":"How do monthly and annual rentals compare?","answer":"A monthly plan covers one month at a time. The annual estimate covers twelve months at the same rate. Switch terms under box sizes to compare the totals."},{"question":"Who can access my box?","answer":"The proposed service uses in-person enrolment and biometric verification before a box is delivered to a private room. Confirm the facility’s rules for joint access and authorised visitors before signing a rental agreement."},{"question":"Does the price include insurance?","answer":"These estimates cover box rental only. Ask the operator about coverage, exclusions, and any separate insurance fees before deciding what to store."},{"question":"Can I book a visit on this site?","answer":"This is a demonstration. You can choose a location, compare sizes, and save a copy of your plan. No visit or rental is booked, and the site collects no payment or identity documents."}]},"Planner":{"kicker":"Reservation preview","intro":"Explore sample pricing. No box will be held and no payment will be taken.","reviewButton":"Review Plan","summaryTitle":"Your rental plan","saveButton":"Save Plan"},"Tracking":{"kicker":"Tracker preview","title":"Sample","emphasis":"vault","intro":"View an example rental in either city.","checkButton":"Check Vault Status","showExamples":true},"Footer":{"footerText":"Independent design demonstration. Locations, rates and rentals are fictional. This project is unaffiliated with MySafe.","contactEmail":"","phone":"","address":""}}</script></head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 14v3"/></symbol>
+  <symbol id="finger" viewBox="0 0 48 48"><path d="M6 16C13 0 35 0 42 16M8 34c3-6-1-11 4-18a15 15 0 0 1 27 8c0 4-.5 8-1.6 12M12 39c3-5 3-10 3-15a9 9 0 0 1 18 0c0 7-.7 12-3.6 18M17 42c3.3-5.3 4-11 4-18a3 3 0 0 1 6 0c0 9-1 15-4 20M3.5 27q0-3 .5-5m40 0q.8 4-.4 9"/></symbol>
+  <symbol id="safe" viewBox="0 0 48 48"><rect x="4" y="5" width="40" height="36" rx="4"/><rect x="9" y="10" width="30" height="26" rx="2"/><circle cx="24" cy="23" r="7.5"/><circle cx="24" cy="23" r="2.2"/><path d="m24 20.8 0-5.3m0 15v-5.3m2.2-2.2h5.3m-15 0h5.3M9 41v3m30-3v3M8 16h3m-3 14h3"/></symbol>
+  <symbol id="shield" viewBox="0 0 48 48"><path d="M24 3C19 7 12 9 6 10v11c0 10 7 19 18 24 11-5 18-14 18-24V10C36 9 29 7 24 3Z"/><path d="m16 23 5.5 5.5L33 17"/></symbol>
+  <symbol id="calendar" viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="34" rx="4"/><path d="M15 4v9M33 4v9M5 18h38m-29 7h2m7 0h2m7 0h2m-20 8h2m7 0h2"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="demo-banner">Design demo only · Fictional locations and sample rates</div>
+  <div class="wrap top">
+    <a href="#home" class="brand" aria-label="STEADFAST SECURITY VAULTS home"><img src="assets/mark.svg" alt=""><span>STEADFAST<small>SECURITY VAULTS</small></span></a>
+    <nav aria-label="Main" id="nav">
+      <button class="nav-reserve" data-reserve>Plan a Rental</button>
+      <a href="#boxes">Box Sizes</a>
+      <a href="#about">How It Works</a>
+      <a href="#locations">Locations</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <div class="client-actions">
+      <button class="track-button" data-track><svg class="icon" aria-hidden="true"><use href="#lock"/></svg>Vault Demo</button>
+      <button class="btn gold top-cta" data-reserve>Plan a Rental</button>
+    </div>
+    <button id="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="hero">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">London <i></i> Manchester</p>
+        <h1>Private Safe<br><em>Deposit Boxes</em></h1>
+        <p class="lead">Keep your jewellery, documents and family heirlooms in a private vault with automated access.</p>
+        <div class="actions">
+          <a class="btn gold" href="#boxes">Explore Box Sizes</a>
+          <button class="btn outline" id="tour-open"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M9.5 7.6 17 12l-7.5 4.4Z"/></svg>How It Works</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="features">
+    <ul class="wrap">
+      <li><svg class="icon"><use href="#finger"/></svg><div>Biometric Access<small>Personal verification</small></div></li>
+      <li><svg class="icon"><use href="#safe"/></svg><div>Automated Vault<small>Robotic box retrieval</small></div></li>
+      <li><svg class="icon"><use href="#shield"/></svg><div>Private Viewing<small>A room to yourself</small></div></li>
+      <li><svg class="icon"><use href="#calendar"/></svg><div>Flexible Rentals<small>Monthly or annual plans</small></div></li>
+    </ul>
+  </div>
+  <section id="boxes" class="block wrap">
+    <div class="center">
+      <p class="eyebrow">Sizes &amp; pricing</p>
+      <h2>Choose your <em>box</em></h2>
+      <p>Compare sample rates by box depth and rental term.</p>
+      <div class="switch" aria-label="Rental term" role="group"><button data-term="1" aria-pressed="true">Monthly</button><button data-term="12" aria-pressed="false">Annual</button></div>
+    </div>
+    <div id="options" class="options"></div>
+  </section>
+  <section id="about" class="band">
+    <div class="wrap block split">
+      <img src="assets/drawer.png" loading="lazy" alt="Brass-trimmed safe deposit drawer in a wall of vault boxes">
+      <div><p class="eyebrow">Inside Steadfast</p><h2>How it <em>works</em></h2>
+        <div id="steps"></div>
+        <button class="btn gold" data-reserve>Plan a Rental</button>
+      </div>
+    </div>
+  </section>
+  <section id="locations" class="wrap block">
+    <div class="center"><p class="eyebrow">Locations</p><h2>Find your <em>vault</em></h2><p>Choose a sample location for your reservation plan.</p></div>
+    <div class="cities">
+      <article><img loading="lazy" src="assets/london.png" alt="London"><div><span><svg class="icon"><use href="#pin"/></svg>England</span><h3>London</h3><button class="btn outline" data-reserve data-city="0" aria-label="Select London">Select Location</button></div></article><article><img loading="lazy" src="assets/manchester.png" alt="Manchester"><div><span><svg class="icon"><use href="#pin"/></svg>England</span><h3>Manchester</h3><button class="btn outline" data-reserve data-city="1" aria-label="Select Manchester">Select Location</button></div></article>
+    </div>
+  </section>
+  <section id="faq" class="band">
+    <div class="wrap block faq">
+      <div><p class="eyebrow">FAQs</p><h2>Common <em>questions</em></h2></div>
+      <div>
+        <details><summary>How can I preview a vault status?</summary><p>Select Vault Demo, then choose London or Manchester to see a fictional rental. This preview cannot access client accounts or accept private keys.</p></details><details><summary>Which box size should I choose?</summary><p>Measure your largest item in its case. Allow space for the lid to close without pressure. The three sample depths are 70, 120 and 170 mm. Confirm the usable length and width with the facility before booking.</p></details><details><summary>How do monthly and annual rentals compare?</summary><p>A monthly plan covers one month at a time. The annual estimate covers twelve months at the same rate. Switch terms under box sizes to compare the totals.</p></details><details><summary>Who can access my box?</summary><p>The proposed service uses in-person enrolment and biometric verification before a box is delivered to a private room. Confirm the facility’s rules for joint access and authorised visitors before signing a rental agreement.</p></details><details><summary>Does the price include insurance?</summary><p>These estimates cover box rental only. Ask the operator about coverage, exclusions, and any separate insurance fees before deciding what to store.</p></details><details><summary>Can I book a visit on this site?</summary><p>This is a demonstration. You can choose a location, compare sizes, and save a copy of your plan. No visit or rental is booked, and the site collects no payment or identity documents.</p></details></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><a href="#home" class="brand" aria-label="STEADFAST SECURITY VAULTS home"><img alt="" src="assets/mark.svg"><span>STEADFAST<small>SECURITY VAULTS</small></span></a>
+  <div><p>Independent design demonstration. Locations, rates and rentals are fictional. This project is unaffiliated with MySafe.</p></div>
+  <div style="display:flex;gap:20px"><button data-track class="text-btn">Vault Demo</button></div></div>
+</footer>
+<dialog id="tour" aria-labelledby="tour-title">
+  <button class="close" aria-label="Close tour"><svg class="icon"><use href="#close"/></svg></button>
+  <div id="scene"></div>
+  <div class="inside"><div class="progress"></div><div aria-live="polite"><p class="eyebrow" id="counter"></p><h2 id="tour-title"></h2><p id="caption"></p></div>
+  <div class="actions"><button class="btn outline" id="prev">Back</button><button class="btn gold" id="next">Next</button></div></div>
+</dialog>
+<dialog id="reservation" aria-labelledby="plan-title">
+  <button class="close" aria-label="Close planner"><svg class="icon"><use href="#close"/></svg></button>
+  <div class="inside">
+    <p class="eyebrow">Reservation preview</p><h2 id="plan-title">Plan a Rental</h2>
+    <p class="notice">Explore sample pricing. No box will be held and no payment will be taken.</p>
+    <form id="plan">
+      <label>Location<select id="city"><option>London</option><option>Manchester</option></select></label>
+      <label>Box size<select id="size"></select></label>
+      <label>Rental term<select id="term"><option value="1">Monthly</option><option value="12">Annual</option></select></label>
+      <div class="total"><span>Estimated rental</span><output id="estimate" for="size term"></output></div>
+      <button class="btn gold">Review Plan</button>
+    </form>
+    <div id="review" hidden>
+      <dl id="summary"></dl>
+      <div class="actions"><button class="btn outline" id="edit">Edit</button><button class="btn gold" id="save">Save Plan</button></div>
+      <p role="status" id="feedback"></p>
+    </div>
+  </div>
+</dialog>
+<dialog id="tracking" aria-labelledby="tracking-title">
+  <button class="close" aria-label="Close tracker"><svg class="icon"><use href="#close"/></svg></button>
+  <div class="inside">
+    <p class="eyebrow"><svg class="icon"><use href="#lock"/></svg>Tracker preview</p>
+    <h2 id="tracking-title" tabindex="-1">Sample <em>vault</em></h2>
+    <div class="try-codes" id="lookup"><p>Choose a fictional rental to preview its status.</p><div><button data-city-demo="0">London</button><button data-city-demo="1">Manchester</button></div></div>
+    <section id="vault-view" hidden>
+      <div class="status-panel">
+        <svg class="icon" aria-hidden="true"><use href="#safe"/></svg>
+        <div><p id="record-kind"></p><h3 id="vault-state"></h3></div>
+      </div>
+      <dl id="vault-facts"></dl>
+      <p id="source-note"></p>
+      <button type="button" class="btn outline" id="finish-view">Choose Another Example</button>
+    </section>
+  </div>
+</dialog>
+</body>
+</html>
