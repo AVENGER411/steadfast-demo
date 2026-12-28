@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Subscription calculator · Steadfast demo</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subscriptions.css">
+<script defer src="subscriptions.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <a href="./" class="brand" aria-label="Steadfast Security Vaults home"><img src="assets/mark.svg" alt=""><span>STEADFAST<small>SECURITY VAULTS</small></span></a>
+  <a class="back" href="./">Back to site</a>
+ </div>
+</header>
+<main class="wrap">
+ <p class="eyebrow">Billing demo</p>
+ <h1>Subscription <em>calculator</em></h1>
+ <p>Use sample amounts only. Changes stay in this tab and never update a client account.</p>
+ <div class="ledger">
+  <section aria-labelledby="inputs">
+   <div class="row"><h2 id="inputs">Rental details</h2><button id="reset" type="button">Reset example</button></div>
+   <div class="fields">
+    <label>Outstanding balance (£)<input id="opening" type="number" required min="0" max="999999.99" step="0.01" inputmode="decimal" value="2000.00"></label>
+    <label>Monthly rate (£)<input id="rate" type="number" required min="0.01" max="999999.99" step="0.01" inputmode="decimal" value="500.00"></label>
+    <label>Months due<input id="months" type="number" required min="0" max="1200" step="1" inputmode="numeric" value="3"></label>
+    <label>Payments received (£)<input id="paid" type="number" required min="0" max="9999999999" step="0.01" inputmode="decimal" value="300.00"></label>
+   </div>
+   <p class="help" id="hint">Enter the balance from before the first monthly bill. It’s added only once.</p>
+  </section>
+  <section class="summary" aria-labelledby="summary">
+   <div class="row"><h2 id="summary">Sample bill</h2><img src="assets/mark.svg" alt=""></div>
+   <dl>
+    <div><dt>Opening balance</dt><dd id="before">—</dd></div>
+    <div><dt id="period">Monthly charges</dt><dd id="charges">—</dd></div>
+    <div><dt>Payments received</dt><dd id="credit">—</dd></div>
+   </dl>
+   <div class="balance"><span>Total due</span><output id="bill" for="opening rate months paid" aria-live="polite">—</output></div>
+  </section>
+ </div>
+ <noscript>Turn on JavaScript to calculate the sample bill.</noscript>
+</main>
+</body>
+</html>
